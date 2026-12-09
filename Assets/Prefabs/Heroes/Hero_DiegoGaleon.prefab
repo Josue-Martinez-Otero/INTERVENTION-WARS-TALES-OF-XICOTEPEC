@@ -1585,6 +1585,7 @@ GameObject:
   - component: {fileID: 5431981502427993023}
   - component: {fileID: 1335082690733912083}
   - component: {fileID: 8070320542343152877}
+  - component: {fileID: 3594299831947888341}
   m_Layer: 8
   m_Name: Hero_DiegoGaleon
   m_TagString: Hero
@@ -1787,6 +1788,31 @@ MonoBehaviour:
   allyColor: {r: 0.2, g: 0.85, b: 0.35, a: 1}
   enemyColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
   shieldColor: {r: 0.3, g: 0.75, b: 1, a: 1}
+--- !u!114 &3594299831947888341
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8377920292008382577}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc51b11b7f985434c9e584800515067b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitIdlePose
+  visualRoot: {fileID: 0}
+  muteLegacyAnimator: 1
+  armDrop: 1
+  armSpread: 0.26
+  foreArmForward: 0.85
+  idleSway: 1
+  breathAmplitude: 2.2
+  breathSpeed: 0.22
+  strideAngle: 26
+  calfBendAngle: 24
+  armSwingAngle: 16
+  stepsPerSecond: 1.7
+  moveBlendTime: 0.18
 --- !u!1 &8547594364118066721
 GameObject:
   m_ObjectHideFlags: 0

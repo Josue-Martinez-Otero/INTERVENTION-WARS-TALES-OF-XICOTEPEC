@@ -19,6 +19,7 @@ GameObject:
   - component: {fileID: 6467007438903101129}
   - component: {fileID: 5953825981352730802}
   - component: {fileID: 6048568494845576902}
+  - component: {fileID: 3157236528198934363}
   m_Layer: 8
   m_Name: Enemy_SkeletonSoldier
   m_TagString: Enemy
@@ -240,6 +241,31 @@ MonoBehaviour:
   loseTargetTime: 6
   scanInterval: 0.25
   coneColor: {r: 1, g: 0.15, b: 0.1, a: 0.22}
+--- !u!114 &3157236528198934363
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 280187955412532454}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc51b11b7f985434c9e584800515067b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitIdlePose
+  visualRoot: {fileID: 0}
+  muteLegacyAnimator: 1
+  armDrop: 1
+  armSpread: 0.26
+  foreArmForward: 0.85
+  idleSway: 1
+  breathAmplitude: 2.2
+  breathSpeed: 0.22
+  strideAngle: 26
+  calfBendAngle: 24
+  armSwingAngle: 16
+  stepsPerSecond: 1.7
+  moveBlendTime: 0.18
 --- !u!1 &389242109865222307
 GameObject:
   m_ObjectHideFlags: 0
