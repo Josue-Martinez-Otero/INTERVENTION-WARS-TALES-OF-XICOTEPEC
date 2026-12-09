@@ -17,8 +17,8 @@ namespace InterventionWars.UI
     /// </summary>
     public class MinimapController : MonoBehaviour
     {
-        [SerializeField] private float worldExtent = 700f;
-        [SerializeField] private float cameraHeight = 900f;
+        [SerializeField] private float worldExtent = 360f;
+        [SerializeField] private float cameraHeight = 500f;
         [SerializeField] private int textureSize = 256;
         [SerializeField] private float dotInterval = 0.2f;
         [SerializeField] private int maxDots = 48;
@@ -72,6 +72,9 @@ namespace InterventionWars.UI
             minimapCamera.farClipPlane = 3000f;
             minimapCamera.depth = -20;
             minimapCamera.transform.rotation = Quaternion.Euler(90f, 0f, 0f);
+            // Render manual (cada 0,2 s y sin niebla): el render automático pintaba el mapa
+            // blanquecino por la niebla exponencial y costaba un draw de todo el bosque por frame.
+            minimapCamera.enabled = false;
 
             dotsLayer = UiKit.Rect(parent, "Dots");
             dotsLayer.anchorMin = Vector2.zero;
@@ -132,7 +135,19 @@ namespace InterventionWars.UI
             {
                 nextDots = Time.time + Mathf.Max(0.05f, dotInterval);
                 RefreshDots(center);
+                RenderMinimap();
             }
+        }
+
+        /// <summary>Render manual del minimapa con la niebla apagada para que el terreno se lea.</summary>
+        private void RenderMinimap()
+        {
+            if (!minimapCamera || !renderTexture) return;
+
+            bool fogWasOn = RenderSettings.fog;
+            RenderSettings.fog = false;
+            minimapCamera.Render();
+            RenderSettings.fog = fogWasOn;
         }
 
         private void RefreshDots(Vector3 center)

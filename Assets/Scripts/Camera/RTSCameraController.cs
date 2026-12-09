@@ -37,6 +37,15 @@ namespace InterventionWars.CameraControl
         [Header("Suavizado")]
         [SerializeField] private float smoothTime = 0.12f;
 
+        [Header("Seguimiento")]
+        [Tooltip("Con qué objetivo se ancla la cámara al pulsar ESPACIO.")]
+        [SerializeField] private Transform followTarget;
+        [SerializeField] private float followSmoothTime = 0.45f;
+        [Tooltip("Distancia a la que se encuadra el escuadrón al anclarse al héroe (estilo Halo Wars).")]
+        [SerializeField] private float followDistance = 38f;
+        [Tooltip("Inclinación táctica al anclarse: más cenital que el encuadre autoral, para ver el escuadrón.")]
+        [SerializeField] private float followPitch = 57f;
+
         [Header("Limites del terreno")]
         [SerializeField] private Terrain terrain;
         [SerializeField] private float terrainMargin = 12f;
@@ -101,11 +110,16 @@ namespace InterventionWars.CameraControl
             float dt = Mathf.Max(Time.unscaledDeltaTime, 0.0001f);
             ReadInput(dt);
 
+            // Cámara anclada al héroe: sigue su posición mientras no se mande otra cosa.
+            if (followTarget)
+                targetFocus = followTarget.position;
+
             targetFocus = ClampToTerrain(targetFocus);
             targetDistance = Mathf.Clamp(targetDistance, minDistance, maxDistance);
             targetPitch = Mathf.Clamp(targetPitch, minPitch, maxPitch);
 
-            focus = Vector3.SmoothDamp(focus, targetFocus, ref focusVelocity, smoothTime, Mathf.Infinity, dt);
+            float follow = followTarget && (targetFocus - followTarget.position).sqrMagnitude < 0.0001f ? followSmoothTime : smoothTime;
+            focus = Vector3.SmoothDamp(focus, targetFocus, ref focusVelocity, follow, Mathf.Infinity, dt);
             distance = Mathf.SmoothDamp(distance, targetDistance, ref distanceVelocity, smoothTime, Mathf.Infinity, dt);
             yaw = Mathf.SmoothDampAngle(yaw, targetYaw, ref yawVelocity, smoothTime, Mathf.Infinity, dt);
             pitch = Mathf.SmoothDampAngle(pitch, targetPitch, ref pitchVelocity, smoothTime, Mathf.Infinity, dt);
@@ -124,6 +138,7 @@ namespace InterventionWars.CameraControl
 
             if (keyboard != null)
             {
+                if (keyboard.spaceKey.wasPressedThisFrame) ToggleFollow();
                 if (keyboard.wKey.isPressed || keyboard.upArrowKey.isPressed) pan.y += 1f;
                 if (keyboard.sKey.isPressed || keyboard.downArrowKey.isPressed) pan.y -= 1f;
                 if (keyboard.dKey.isPressed || keyboard.rightArrowKey.isPressed) pan.x += 1f;
@@ -173,6 +188,8 @@ namespace InterventionWars.CameraControl
             pan = Vector2.ClampMagnitude(pan, 1f);
             if (pan.sqrMagnitude > 0.0001f)
             {
+                // Cualquier paneo manual suelta el ancla del héroe.
+                if (followTarget) followTarget = null;
                 // Paneo en el plano del mundo: al alejar el zoom, el desplazamiento gana metros para sentirse igual.
                 float speed = panSpeed * Mathf.Clamp(distance / panReferenceDistance, 0.4f, 6f);
                 Quaternion flat = Quaternion.Euler(0f, targetYaw, 0f);
@@ -187,6 +204,27 @@ namespace InterventionWars.CameraControl
 
         private static bool PointerOverUI() =>
             EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+
+        /// <summary>ESPACIO: alterna entre cámara libre y cámara anclada al héroe.</summary>
+        private void ToggleFollow()
+        {
+            if (followTarget)
+            {
+                StopFollowing();
+                Debug.Log("[Cámara] Libre");
+                return;
+            }
+
+            var leader = Units.SquadLeader.Instance;
+            if (!leader)
+            {
+                Debug.Log("[Cámara] No hay héroe en esta escena");
+                return;
+            }
+
+            Follow(leader.transform);
+            Debug.Log("[Cámara] Siguiendo al héroe");
+        }
 
         private void ApplyTransform()
         {
@@ -206,6 +244,27 @@ namespace InterventionWars.CameraControl
 
             transform.SetPositionAndRotation(position, view);
         }
+
+        /// <summary>Ancla la cámara a un objetivo (héroe) y lo encuadra al instante.</summary>
+        public void Follow(Transform target)
+        {
+            followTarget = target;
+            if (!target) return;
+            focus = targetFocus = ClampToTerrain(target.position);
+            focusVelocity = Vector3.zero;
+            // Encuadre táctico: se acerca a la distancia de escuadrón para que las unidades se lean.
+            targetDistance = Mathf.Clamp(followDistance, minDistance, maxDistance);
+            targetPitch = Mathf.Clamp(followPitch, minPitch, maxPitch);
+            ApplyTransform();
+        }
+
+        /// <summary>Suelta el ancla sin mover la cámara.</summary>
+        public void StopFollowing()
+        {
+            followTarget = null;
+        }
+
+        public bool IsFollowing => followTarget != null;
 
         /// <summary>Encuadre inmediato (teletransporte del MapDebugPanel): sin suavizado para que el salto sea exacto.</summary>
         public override void FocusOn(Vector3 worldPosition)
