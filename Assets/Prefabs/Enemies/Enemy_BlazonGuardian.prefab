@@ -1478,6 +1478,7 @@ GameObject:
   - component: {fileID: 1760993430287300237}
   - component: {fileID: 7449679903894018747}
   - component: {fileID: 1433231494424045276}
+  - component: {fileID: 3577003814519596937}
   m_Layer: 8
   m_Name: Enemy_BlazonGuardian
   m_TagString: Enemy
@@ -1699,6 +1700,31 @@ MonoBehaviour:
   loseTargetTime: 6
   scanInterval: 0.25
   coneColor: {r: 1, g: 0.15, b: 0.1, a: 0.22}
+--- !u!114 &3577003814519596937
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8692201634067867687}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc51b11b7f985434c9e584800515067b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitIdlePose
+  visualRoot: {fileID: 0}
+  muteLegacyAnimator: 1
+  armDrop: 1
+  armSpread: 0.26
+  foreArmForward: 0.85
+  idleSway: 1
+  breathAmplitude: 2.2
+  breathSpeed: 0.22
+  strideAngle: 26
+  calfBendAngle: 24
+  armSwingAngle: 16
+  stepsPerSecond: 1.7
+  moveBlendTime: 0.18
 --- !u!1 &8743299029859004314
 GameObject:
   m_ObjectHideFlags: 0

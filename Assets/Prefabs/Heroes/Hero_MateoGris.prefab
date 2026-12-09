@@ -2069,6 +2069,7 @@ GameObject:
   - component: {fileID: 6841449633698227631}
   - component: {fileID: 2846901136561684445}
   - component: {fileID: 6375197939234468930}
+  - component: {fileID: 1589020498310219204}
   m_Layer: 8
   m_Name: Hero_MateoGris
   m_TagString: Hero
@@ -2271,6 +2272,31 @@ MonoBehaviour:
   allyColor: {r: 0.2, g: 0.85, b: 0.35, a: 1}
   enemyColor: {r: 0.9, g: 0.2, b: 0.2, a: 1}
   shieldColor: {r: 0.3, g: 0.75, b: 1, a: 1}
+--- !u!114 &1589020498310219204
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6305582734935054583}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dc51b11b7f985434c9e584800515067b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitIdlePose
+  visualRoot: {fileID: 0}
+  muteLegacyAnimator: 1
+  armDrop: 1
+  armSpread: 0.26
+  foreArmForward: 0.85
+  idleSway: 1
+  breathAmplitude: 2.2
+  breathSpeed: 0.22
+  strideAngle: 26
+  calfBendAngle: 24
+  armSwingAngle: 16
+  stepsPerSecond: 1.7
+  moveBlendTime: 0.18
 --- !u!1 &6565093685652654458
 GameObject:
   m_ObjectHideFlags: 0
