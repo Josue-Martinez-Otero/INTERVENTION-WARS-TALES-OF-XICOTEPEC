@@ -28,6 +28,8 @@ namespace InterventionWars.Units
         /// <summary>(punto, esAtaque)</summary>
         public event Action<Vector3, bool> OrderIssued;
 
+        private static readonly RaycastHit[] _hits = new RaycastHit[24];
+
         private void Awake()
         {
             if (Instance && Instance != this) { Destroy(this); return; }
@@ -42,11 +44,113 @@ namespace InterventionWars.Units
         private void Update()
         {
             var mouse = Mouse.current;
-            if (mouse == null || !mouse.rightButton.wasPressedThisFrame) return;
-            if (EventSystem.current && EventSystem.current.IsPointerOverGameObject()) return;
-            if (BuildingSystem.Instance && BuildingSystem.Instance.IsPlacing) return;
+            if (mouse == null) return;
 
-            IssueOrderAt(mouse.position.ReadValue());
+            Vector2 pointer = mouse.position.ReadValue();
+            bool overUI = (EventSystem.current && EventSystem.current.IsPointerOverGameObject())
+                          || (BuildingSystem.Instance && BuildingSystem.Instance.IsPlacing);
+
+            // Cursor de suelo: el anillo que sigue al puntero y anuncia qué hará el clic.
+            if (TacticalFeedback.Instance)
+            {
+                if (!overUI && TryResolveOrderTarget(pointer, out Vector3 hoverPoint, out UnitStats hoverTarget))
+                    TacticalFeedback.Instance.SetCursor(hoverPoint, hoverTarget != null, true);
+                else
+                    TacticalFeedback.Instance.SetCursor(Vector3.zero, false, false);
+            }
+
+            if (overUI) return;
+            if (!mouse.rightButton.wasPressedThisFrame) return;
+
+            IssueOrderAt(pointer);
+        }
+
+        /// <summary>
+        /// Resuelve qué hay bajo el puntero: el Ascendido si se apunta a uno, si no el punto de
+        /// suelo más cercano sobre el NavMesh. Lo comparten el cursor de suelo y la orden, para
+        /// que el anillo enseñe exactamente lo que va a pasar al hacer clic.
+        /// Los triggers se ignoran: los volúmenes de niebla (FogZone) tienen BoxCollider trigger y
+        /// si no, la orden se resolvía contra la cara del volumen en vez de contra el terreno.
+        /// </summary>
+        public bool TryResolveOrderTarget(Vector2 screenPoint, out Vector3 point, out UnitStats target)
+        {
+            point = Vector3.zero;
+            target = null;
+
+            var cam = Camera.main;
+            if (!cam) return false;
+
+            Ray ray = cam.ScreenPointToRay(screenPoint);
+
+            int count = Physics.RaycastNonAlloc(ray, _hits, 4000f, ~0, QueryTriggerInteraction.Collide);
+            if (count > 0)
+            {
+                // de más cerca a más lejos
+                for (int i = 1; i < count; i++)
+                {
+                    var item = _hits[i];
+                    int j = i - 1;
+                    while (j >= 0 && _hits[j].distance > item.distance) { _hits[j + 1] = _hits[j]; j--; }
+                    _hits[j + 1] = item;
+                }
+
+                // 1) Ascendido bajo el puntero (si no queda tapado por algo sólido)
+                for (int i = 0; i < count; i++)
+                {
+                    var hit = _hits[i];
+                    var unit = hit.collider.GetComponentInParent<UnitStats>();
+                    if (unit && !unit.IsDead && unit.Faction == Faction.Ascended)
+                    {
+                        target = unit;
+                        point = unit.transform.position;
+                        return true;
+                    }
+                    if (!hit.collider.isTrigger) break;
+                }
+
+                // 2) terreno: es el destino válido aunque haya un obstáculo delante
+                for (int i = 0; i < count; i++)
+                {
+                    var hit = _hits[i];
+                    if (hit.collider.isTrigger) continue;
+                    if (hit.collider is TerrainCollider || hit.collider.GetComponentInParent<Terrain>())
+                    {
+                        point = GroundPoint(hit.point);
+                        return true;
+                    }
+                }
+
+                // 3) primer impacto sólido, o el trigger más cercano si no hay sólidos
+                for (int i = 0; i < count; i++)
+                    if (!_hits[i].collider.isTrigger)
+                    {
+                        point = GroundPoint(_hits[i].point);
+                        return true;
+                    }
+
+                point = GroundPoint(_hits[0].point);
+                return true;
+            }
+
+            // Sin impacto (cielo o fuera del terreno): se proyecta sobre el plano del foco.
+            var plane = new Plane(Vector3.up, new Vector3(0f, ray.origin.y, 0f));
+            if (!plane.Raycast(ray, out float enter)) return false;
+
+            point = GroundPoint(ray.GetPoint(enter));
+            return true;
+        }
+
+        /// <summary>Asienta un punto sobre la superficie del terreno y, si puede, sobre el NavMesh.</summary>
+        private static Vector3 GroundPoint(Vector3 point)
+        {
+            var terrain = Terrain.activeTerrain;
+            if (terrain)
+                point.y = terrain.SampleHeight(point) + terrain.transform.position.y;
+
+            if (NavMesh.SamplePosition(point, out NavMeshHit navHit, 4f, NavMesh.AllAreas))
+                point = navHit.position;
+
+            return point + Vector3.up * 0.05f;
         }
 
         /// <summary>
@@ -55,34 +159,18 @@ namespace InterventionWars.Units
         /// </summary>
         public bool IssueOrderAt(Vector2 screenPoint)
         {
-            var cam = Camera.main;
-            if (!cam) return false;
+            if (!TryResolveOrderTarget(screenPoint, out Vector3 point, out UnitStats target)) return false;
 
-            Ray ray = cam.ScreenPointToRay(screenPoint);
             var squad = CurrentSquad();
 
-            if (Physics.Raycast(ray, out RaycastHit hit, 4000f))
+            if (target != null)
             {
-                var target = hit.collider.GetComponentInParent<UnitStats>();
-                if (target && !target.IsDead && target.Faction == Faction.Ascended)
-                {
-                    OrderAttack(squad, target);
-                    TacticalFeedback.Instance?.SpawnMarker(target.transform.position, true);
-                    OrderIssued?.Invoke(target.transform.position, true);
-                    return true;
-                }
-
-                OrderMove(squad, hit.point);
-                TacticalFeedback.Instance?.SpawnMarker(hit.point, false);
-                OrderIssued?.Invoke(hit.point, false);
+                OrderAttack(squad, target);
+                TacticalFeedback.Instance?.SpawnMarker(target.transform.position, true);
+                OrderIssued?.Invoke(target.transform.position, true);
                 return true;
             }
 
-            // Sin impacto (cielo o fuera del terreno): se proyecta sobre el plano del foco.
-            var plane = new Plane(Vector3.up, new Vector3(0f, ray.origin.y, 0f));
-            if (!plane.Raycast(ray, out float enter)) return false;
-
-            Vector3 point = ray.GetPoint(enter);
             OrderMove(squad, point);
             TacticalFeedback.Instance?.SpawnMarker(point, false);
             OrderIssued?.Invoke(point, false);

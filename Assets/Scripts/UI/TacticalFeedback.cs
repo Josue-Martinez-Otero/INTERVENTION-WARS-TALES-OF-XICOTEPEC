@@ -26,7 +26,14 @@ namespace InterventionWars.UI
         [SerializeField] private float markerStartRadius = 0.6f;
         [SerializeField] private float markerEndRadius = 3.2f;
 
+        [Header("Cursor de suelo")]
+        [SerializeField] private float cursorRadius = 1.7f;
+        [SerializeField] private float cursorWidth = 0.13f;
+        [SerializeField] private int cursorSegments = 48;
+        [SerializeField] private float cursorLift = 0.3f;
+
         private Material allyMaterial, enemyMaterial, moveMaterial, attackMaterial;
+        private LineRenderer cursor;
         private readonly Dictionary<UnitStats, LineRenderer> rings = new Dictionary<UnitStats, LineRenderer>();
         private readonly List<Marker> markers = new List<Marker>();
         private readonly List<UnitStats> selection = new List<UnitStats>();
@@ -136,6 +143,54 @@ namespace InterventionWars.UI
                 born = Time.time,
                 color = color
             });
+        }
+
+        // ----------------------------------------------------------------- CURSOR
+        /// <summary>
+        /// Cursor de suelo estilo Halo Wars: un anillo pegado al terreno que sigue al puntero.
+        /// Verde si el clic mueve, rojo si el clic ataca al Ascendido señalado.
+        /// </summary>
+        public void SetCursor(Vector3 point, bool attack, bool visible)
+        {
+            if (!cursor)
+            {
+                if (!visible) return;
+                var go = new GameObject("OrderCursor");
+                go.transform.SetParent(transform, false);
+
+                cursor = go.AddComponent<LineRenderer>();
+                cursor.useWorldSpace = true;
+                cursor.loop = true;
+                cursor.positionCount = Mathf.Max(24, cursorSegments);
+                cursor.widthMultiplier = cursorWidth;
+                cursor.numCapVertices = 2;
+                cursor.shadowCastingMode = ShadowCastingMode.Off;
+                cursor.receiveShadows = false;
+            }
+
+            cursor.enabled = visible;
+            if (!visible) return;
+
+            cursor.material = attack ? AttackMaterial : MoveMaterial;
+            var color = attack ? new Color(1f, 0.35f, 0.28f, 0.95f) : new Color(0.45f, 1f, 0.7f, 0.95f);
+            cursor.startColor = cursor.endColor = color;
+            DrawGroundRing(cursor, point, attack ? cursorRadius * 0.75f : cursorRadius);
+        }
+
+        /// <summary>Anillo proyectado: cada vértice se apoya en la altura real del terreno.</summary>
+        private void DrawGroundRing(LineRenderer line, Vector3 center, float radius)
+        {
+            int count = line.positionCount;
+            var terrain = Terrain.activeTerrain;
+            float baseY = center.y;
+
+            for (int i = 0; i < count; i++)
+            {
+                float angle = (i / (float)count) * Mathf.PI * 2f;
+                var p = new Vector3(center.x + Mathf.Cos(angle) * radius, 0f, center.z + Mathf.Sin(angle) * radius);
+                p.y = terrain ? terrain.SampleHeight(p) + terrain.transform.position.y + cursorLift : baseY + cursorLift;
+                line.SetPosition(i, p);
+            }
         }
 
         private Material MoveMaterial =>
