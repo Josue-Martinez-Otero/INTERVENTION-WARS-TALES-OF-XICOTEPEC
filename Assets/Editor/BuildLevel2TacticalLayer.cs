@@ -229,7 +229,7 @@ public static class BuildLevel2TacticalLayer
             var panel = panelGO.GetComponent<MapDebugPanel>();
             var so = new SerializedObject(panel);
             var scenes = so.FindProperty("levelScenes");
-            var names = new[] { "Level1_FogForest", "Level2_HydroDam", "Sandbox_TestMap" };
+            var names = new[] { "Level1_FogForest", "Level2_HydroDam", "Level3_CrestBastion", "Sandbox_TestMap" };
             scenes.arraySize = names.Length;
             for (int i = 0; i < names.Length; i++) scenes.GetArrayElementAtIndex(i).stringValue = names[i];
             so.FindProperty("visibleOnStart").boolValue = true;

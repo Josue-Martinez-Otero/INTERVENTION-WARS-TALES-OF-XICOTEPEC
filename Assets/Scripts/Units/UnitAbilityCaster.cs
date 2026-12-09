@@ -39,6 +39,10 @@ namespace InterventionWars.Units
 
         public bool IsReady(int index) => !readyAt.TryGetValue(index, out float t) || Time.time >= t;
 
+        /// <summary>Segundos que faltan para poder volver a lanzar la habilidad (HUD §05.4).</summary>
+        public float RemainingCooldown(int index)
+            => readyAt.TryGetValue(index, out float t) ? Mathf.Max(0f, t - Time.time) : 0f;
+
         private void Update()
         {
             if (!autoCastEnabled || stats.IsDead || stats.IsStunned || Time.time < nextCheck) return;

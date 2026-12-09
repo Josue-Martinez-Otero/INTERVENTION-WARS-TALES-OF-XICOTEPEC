@@ -205,7 +205,7 @@ public static class BuildLevel1TacticalLayer
             so.FindProperty("visibleOnStart").boolValue = true;
             SetGameObjectArray(so.FindProperty("heroPrefabs"), "Assets/Prefabs/Heroes/", Heroes);
             SetGameObjectArray(so.FindProperty("allyPrefabs"), "Assets/Prefabs/Allies/", Allies);
-            var sceneIds = new[] { "Level1_FogForest", "Sandbox_TestMap" };
+            var sceneIds = new[] { "Level1_FogForest", "Level2_HydroDam", "Level3_CrestBastion", "Sandbox_TestMap" };
             var scenes = so.FindProperty("levelScenes");
             scenes.arraySize = sceneIds.Length;
             for (int i = 0; i < sceneIds.Length; i++) scenes.GetArrayElementAtIndex(i).stringValue = sceneIds[i];
@@ -315,6 +315,9 @@ public static class BuildLevel1TacticalLayer
         // ---------- Patrullas ----------
         var routeA = root.Find("PatrolRoutes/Route_A_Inhibidores");
         var routeB = root.Find("PatrolRoutes/Route_B_Emboscada");
+        // Las rutas se autoran en Place (antes del horneado), asi que se proyectan aqui, con el NavMesh ya listo.
+        SnapRoute(routeA);
+        SnapRoute(routeB);
         var patrols = Child(ascended, "Patrols");
         enemies += DeployPatrol(patrols, routeA, "Patrol_A", new[] { "Enemy_SkeletonSoldier", "Enemy_SkeletonSoldier" }, terrain);
         enemies += DeployPatrol(patrols, routeB, "Patrol_B", new[] { "Enemy_BlazonGuardian", "Enemy_SkeletonSoldier" }, terrain);
@@ -336,7 +339,7 @@ public static class BuildLevel1TacticalLayer
         for (int i = 0; i < prefabs.Length; i++)
         {
             var start = route.childCount > 0 ? route.GetChild(0).position : route.position;
-            var p = Ring(start, 2.6f, i, prefabs.Length, terrain);
+            var p = SnapToNavMesh(Ring(start, 2.6f, i, prefabs.Length, terrain));
             var go = SpawnUnit(group, "Enemies", prefabs[i], p, 180f);
             if (!go) continue;
             go.name = $"{name}_{prefabs[i].Replace("Enemy_", "")}_{i + 1:00}";
@@ -389,6 +392,25 @@ public static class BuildLevel1TacticalLayer
         var p = center + new Vector3(Mathf.Cos(ang) * radius, 0f, Mathf.Sin(ang) * radius);
         p.y = GroundY(terrain, p) + 0.4f;
         return p;
+    }
+
+    static Vector3 SnapToNavMesh(Vector3 p, float radius = 8f)
+    {
+        return NavMesh.SamplePosition(p, out NavMeshHit hit, radius, NavMesh.AllAreas)
+            ? hit.position + Vector3.up * 0.1f
+            : p;
+    }
+
+    /// <summary>Proyecta los waypoints de una ruta sobre el NavMesh horneado.</summary>
+    static void SnapRoute(Transform route, float radius = 20f)
+    {
+        if (!route) return;
+        for (int i = 0; i < route.childCount; i++)
+        {
+            var wp = route.GetChild(i);
+            if (NavMesh.SamplePosition(wp.position, out NavMeshHit hit, radius, NavMesh.AllAreas))
+                wp.position = hit.position + Vector3.up * 0.1f;
+        }
     }
 
     static float GroundY(Terrain t, Vector3 world)
