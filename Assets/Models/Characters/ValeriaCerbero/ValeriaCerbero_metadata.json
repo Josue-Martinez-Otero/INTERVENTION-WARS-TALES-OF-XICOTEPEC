@@ -1,0 +1,24 @@
+{
+  "task_id": "e29bf099-dc93-42f2-b4cf-833e59242960",
+  "original_generation_task_id": "3ed8e2e2-a230-44be-b26a-7ba437b158b5",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/3ed8e2e2-a230-44be-b26a-7ba437b158b5/tripo_model_3ed8e2e2-a230-44be-b26a-7ba437b158b5.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC8zZWQ4ZTJlMi1hMjMwLTQ0YmUtYjI2YS03YmE0MzdiMTU4YjUvdHJpcG9fbW9kZWxfM2VkOGUyZTItYTIzMC00NGJlLWIyNmEtN2JhNDM3YjE1OGI1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjAzNH19fV19&Signature=RdGnqVmN8Xhh80aD-E-RQVfRF0aPctSNf4sQ6-rVAa0J~PVeYUM1OFS09A96BDZpcE7BdizFRHpl0a9KZxEkIr2zrFBuJ7J4i-BDjnAlpIp4uboP5BWZbcM0kGF-rhx0Bc3yjAbsy~D-IaLH62ZV2mhQ2HPQu1UXQRXlT3h2MKR5s~ABFT9OdudjcY2KVH05KGq3F~3q7WqFiIk7l531WOADsQDFU77FFvGISDx5i4ZksR47zMxnKtC2s3Pfcr2-b7hVJhOogbq9JHm4ZF6G4cscEwFeSKGizKbw-c1fjO0zoEN9Nh8Vh36ZtHtts8TeEsNkm9PtTdEZQo3enohOsA__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model_rigged",
+  "generation_date": "2026-11-30T14:15:09.915151",
+  "description": "Female military engineer, 1.75 m, realistic sci-fi soldier. Pilot suit with mechanical T-4 exoskeleton arms, helmet with HUD visor, tactical armor plates in dark grey and orange. Standing full body, game-ready character, standing upright in T-pose, arms fully extended horizontally at shoulder height, palms facing down, legs straight, feet shoulder-width apart, T-pose",
+  "negative_prompt": "weapon in hands, base, pedestal, palms facing forward, palms facing up",
+  "pose_type": "T-pose",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 10000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "rig_type": "biped",
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\ValeriaCerbero\\ValeriaCerbero_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\ValeriaCerbero\\ValeriaCerbero.glb"
+}

@@ -1,0 +1,23 @@
+{
+  "task_id": "ca36717f-7605-4026-9e59-14d6cb2e80fa",
+  "original_generation_task_id": "e19bdd28-bcbc-44b9-9c97-a9fe4e6b54f7",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/e19bdd28-bcbc-44b9-9c97-a9fe4e6b54f7/tripo_model_e19bdd28-bcbc-44b9-9c97-a9fe4e6b54f7.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC9lMTliZGQyOC1iY2JjLTQ0YjktOWM5Ny1hOWZlNGU2YjU0ZjcvdHJpcG9fbW9kZWxfZTE5YmRkMjgtYmNiYy00NGI5LTljOTctYTlmZTRlNmI1NGY3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjI1NX19fV19&Signature=FW6n5lnsUYA7TxtuTxUS3XP6KsnY2C~X-R0jEEH5SO8yY-CEbrbPDqeET3eHNpSvRKnA7MofyjARCv32HCver9AL9HQ9SA8hJhz~BMTy7ONrm8jwSx6mnfQQfw4cSy1His3wewXBshAmpqWlcLLfgMnghlxqQxH8cAbnn7Xr3jn6UF71aa2KuR2IE1fBCSUdHJfv31BwMz1fArlLi-HBrgmHW5s3-6MBeLRa6mmiyovhI13gaRBVbb0V24nzivgv0zVBZuqqDMvJHFVcCsIy8egTTLI1GirblmAm~sN4JeWfICELZ~97V49YPuBRxgExscQJcWGTpsCAbhR8L5zkuA__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:17:43.268452",
+  "description": "Sci-fi military assault rifle \"C-14 Cazador\" with underbarrel 40mm grenade launcher, forest camouflage green and black, realistic, game-ready prop, side view, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 3000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Rifle_C14\\Rifle_C14_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Rifle_C14\\Rifle_C14.fbx"
+}

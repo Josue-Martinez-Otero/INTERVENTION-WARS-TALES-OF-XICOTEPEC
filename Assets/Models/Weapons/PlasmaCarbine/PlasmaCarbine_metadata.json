@@ -1,0 +1,23 @@
+{
+  "task_id": "f9b444e2-0a30-4c24-b21c-f5c4d33414d7",
+  "original_generation_task_id": "de8a66db-3bb1-45eb-933c-e83be35eaaec",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/de8a66db-3bb1-45eb-933c-e83be35eaaec/tripo_model_de8a66db-3bb1-45eb-933c-e83be35eaaec.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC9kZThhNjZkYi0zYmIxLTQ1ZWItOTMzYy1lODNiZTM1ZWFhZWMvdHJpcG9fbW9kZWxfZGU4YTY2ZGItM2JiMS00NWViLTkzM2MtZTgzYmUzNWVhYWVjLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjMwNX19fV19&Signature=XrKYCj2cerVm1MihigutGW-MYyxINsugG-ESaPtGOFHKpDXJt6Jjqucc-38i8LkNuWZ8Gx8nvk7TywZlLVdrbRMgbTqnM3aZmZ2baMZz~~sLwjpTIIpAUJOx09EKggktz~TgzouILDxY6vJ2jLwoxG7FaXwIdRkH5AjceZCGxrbNrbhuI6X8gkC99PEHuK2ukicCX1q7g9Qjnwp9rAiok3Pp0Utd9bnmIPPNv-PP12NiZN2hKySKtkrsrnoNpFHXWNCAlERml7VjRoKPE4t1CQZX-siPPy~My5CWZ5xzFLlZkISp710SdbAN9DGN7G9TlBYEGGj2UPaxzqhwXa1Wyg__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:18:31.824575",
+  "description": "Alien light plasma carbine, biomechanical design with bone-white and dark grey segments and glowing red plasma chamber, sci-fi weapon, game-ready prop, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 3000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\PlasmaCarbine\\PlasmaCarbine_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\PlasmaCarbine\\PlasmaCarbine.fbx"
+}

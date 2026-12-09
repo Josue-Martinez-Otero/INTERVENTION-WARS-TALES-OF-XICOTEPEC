@@ -1,0 +1,24 @@
+{
+  "task_id": "b362d684-d414-43fc-a7a1-dd4419f55b55",
+  "original_generation_task_id": "a1ae5538-89f9-4186-8b0c-76d5355c7c04",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/a1ae5538-89f9-4186-8b0c-76d5355c7c04/tripo_model_a1ae5538-89f9-4186-8b0c-76d5355c7c04.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC9hMWFlNTUzOC04OWY5LTQxODYtOGIwYy03NmQ1MzU1YzdjMDQvdHJpcG9fbW9kZWxfYTFhZTU1MzgtODlmOS00MTg2LThiMGMtNzZkNTM1NWM3YzA0LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjA1OH19fV19&Signature=L3ZrCH~atspjNkk7v3NX7A6nJjmX~ows5YmOLTBWIyulToNGtpO1GbJTqsjmg3UUT-67YfxwJd9Sv8JWA-U7yT3jDrKuo~ZYYg3ClD6FxWVVMav0wep7E9WSopdFj3zXFoD1uEQ7OBMPE1o1HYibFGIFGwGzf-Tkv-sO2lFYdgY16MZ8g806ezJOUjWysjNFP5NRFPKoUnZKSM3pSFeJhVH-xe27Oqh~-HxKCQO~vIdoftnMb2-ihdddGi9b6JUYUyFpIe48z080atPGJQ3GR~BBtl4QzNhiiaFnlYIr-sz58XyEVNPH0pJ6zOEZ~rNz4-l4CeRbTyelNeJLwrpziw__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model_rigged",
+  "generation_date": "2026-11-30T14:15:19.231601",
+  "description": "31-year-old female military doctor and scientist, 1.65 m, tactical white-grey lab coat with kevlar elbow pads, medical harness with pouches, bio-scanner on forearm, hair tied back. Full body realistic game-ready character, standing upright in T-pose, arms fully extended horizontally at shoulder height, palms facing down, legs straight, feet shoulder-width apart, T-pose",
+  "negative_prompt": "weapon in hands, base, pedestal, palms facing forward, palms facing up",
+  "pose_type": "T-pose",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 10000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "rig_type": "biped",
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DraSofia\\DraSofia_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DraSofia\\DraSofia.glb"
+}

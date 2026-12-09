@@ -1,0 +1,23 @@
+{
+  "task_id": "9d600cc4-58db-4296-b531-77025e921727",
+  "original_generation_task_id": "09cc3697-e49f-42a1-a44a-5727d29af835",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/09cc3697-e49f-42a1-a44a-5727d29af835/tripo_model_09cc3697-e49f-42a1-a44a-5727d29af835.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC8wOWNjMzY5Ny1lNDlmLTQyYTEtYTQ0YS01NzI3ZDI5YWY4MzUvdHJpcG9fbW9kZWxfMDljYzM2OTctZTQ5Zi00MmExLWE0NGEtNTcyN2QyOWFmODM1LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjMwNH19fV19&Signature=jjk-5Xf07-gZT4-TDQeH~EYs3z9602kfikyZpRkM5vxuhNyXa5r9l6POEmNdT4XtMuCjebUQBxPtQ8hAByt~pUlFHL-FKExnuq2ayluizQn4i1qHHoycoFzyiL5~L73U4eQ~-060DQJGGudJR~yevxH7M2kn9rN0FiRNDFyeAokbYKLBq0xX4sPxqOfz3XJsNgPYBtw0DITZ1fx0lPsESSGMqd3k5uEkDumzCLPm1b2iNAYYkKbA7mZQJmSGijeZedwKENu0H9urcsBvoG43HbUE7mYbTTlsEHGKy5xQ4YdXry4sCjPJz-d8nO8hKZ5Rq9~m6NXIeXIFcXuBnMtkvQ__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:18:32.704402",
+  "description": "Modern 9mm semi-automatic pistol, matte black polymer, realistic military sidearm, game-ready prop, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 2000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Pistol_9mm\\Pistol_9mm_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Pistol_9mm\\Pistol_9mm.fbx"
+}

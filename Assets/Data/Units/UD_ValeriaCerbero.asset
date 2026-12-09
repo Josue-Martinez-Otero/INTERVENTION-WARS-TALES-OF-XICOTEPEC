@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_ValeriaCerbero
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: Valeria "Cerbero" Rivas
+  roleDescription: Ingeniera / Blindados y Mechas
+  faction: 0
+  role: 0
+  maxHealth: 720
+  maxShield: 0
+  moveSpeed: 4.2
+  attackRange: 15
+  damage: 42
+  damageType: 1
+  attacksPerSecond: 0.85
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 18
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 0
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 1.75
+  abilities:
+  - abilityName: Sobrecarga de Blindaje
+    description: "Escudo electromagn\xE9tico a unidades cercanas."
+    effect: 5
+    cooldown: 30
+    radius: 8
+    magnitude: 120
+    duration: 8
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: Despliegue de Mecha Titan
+    description: "Invoca el mecha b\xEDpode Mamut (prototipo)."
+    effect: 16
+    cooldown: 90
+    radius: 4
+    magnitude: 0
+    duration: 0
+    castRange: 8
+    delay: 0
+    autoCast: 0
+  - abilityName: "Drones de Reparaci\xF3n"
+    description: "Repara unidades aliadas en \xE1rea."
+    effect: 1
+    cooldown: 25
+    radius: 12
+    magnitude: 20
+    duration: 5
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: Pulso Disruptor
+    description: "Carga EMP que aturde m\xE1quinas."
+    effect: 8
+    cooldown: 35
+    radius: 10
+    magnitude: 0
+    duration: 3
+    castRange: 16
+    delay: 0
+    autoCast: 1
+  items:
+  - "Estaci\xF3n de Reparaci\xF3n"
+  - "Bater\xEDa de Energ\xEDa"

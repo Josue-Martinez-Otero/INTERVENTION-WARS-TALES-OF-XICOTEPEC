@@ -1,0 +1,24 @@
+{
+  "task_id": "9bb8be6d-8afe-439b-ae92-eef3e003a520",
+  "original_generation_task_id": "e6be95ca-7b30-47cb-be62-96efc0aa5b34",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/e6be95ca-7b30-47cb-be62-96efc0aa5b34/tripo_model_e6be95ca-7b30-47cb-be62-96efc0aa5b34.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC9lNmJlOTVjYS03YjMwLTQ3Y2ItYmU2Mi05NmVmYzBhYTViMzQvdHJpcG9fbW9kZWxfZTZiZTk1Y2EtN2IzMC00N2NiLWJlNjItOTZlZmMwYWE1YjM0LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjA1Mn19fV19&Signature=Pezy53IJh1SKolX1T9tjb8f9RC1IppHjhlBXLau01cP7M0zqQqUVPO268pV3nKhaqymrnx0fmZ2WYUlejWH88xoGfWeRW--tZsCGk7Wa5sNJwjBmOcnyDN3JjIT~PAZ4LYEaLENhoZ9mF6iZxCjjXxRP1Q~47rrnXJpl897al58xVZ~C0WNcDNRaR3yV3WOLkBN47PTca4YTnQazDmqMxSj0ZE1NE6t4ZAXEhT9t4E58FHk~wjsU-PRjvUzwDiggySVZ0sF5DTNju47wm~-Ilaojk~YqBpj5AEaQZMokPOc11F7opc2S7j7HNQkqU25gtXwHfHAGCneG1kVcHJAkeA__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model_rigged",
+  "generation_date": "2026-11-30T14:15:11.204888",
+  "description": "62-year-old Mexican mountain guide, 1.68 m, grey mustache, straw hat, rugged field clothes with adapted tactical vest, short-wave radio on chest, machete sheath on belt. Full body realistic game-ready character, standing upright in T-pose, arms fully extended horizontally at shoulder height, palms facing down, legs straight, feet shoulder-width apart, T-pose",
+  "negative_prompt": "weapon in hands, base, pedestal, palms facing forward, palms facing up",
+  "pose_type": "T-pose",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 10000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "rig_type": "biped",
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DonRamiro\\DonRamiro_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DonRamiro\\DonRamiro.glb"
+}

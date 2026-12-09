@@ -1,0 +1,23 @@
+{
+  "task_id": "4042bb69-2973-4c23-9336-a89f294d2f73",
+  "original_generation_task_id": "dd53152d-3836-4cec-b26a-3995b103f061",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/dd53152d-3836-4cec-b26a-3995b103f061/tripo_model_dd53152d-3836-4cec-b26a-3995b103f061.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC9kZDUzMTUyZC0zODM2LTRjZWMtYjI2YS0zOTk1YjEwM2YwNjEvdHJpcG9fbW9kZWxfZGQ1MzE1MmQtMzgzNi00Y2VjLWIyNmEtMzk5NWIxMDNmMDYxLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjIwMn19fV19&Signature=lDCz9W3QsC-E7rto8zrUBA~wc~9oKP~n2OoV0cDmbU1Bjg5P8bStkIF4XTwbF3rmr0uezhv6goHyrz3lfozfkoWbcwAkMveQitUtqSj1-lHir7nVwUzpY5PbtmpjHRtrQk9q0k7NSbBHHIAwZ4sAXgR2TQEHPV~8wzoJQ~7AfZLeKF0yvhA0Z9qSBkeWI1k0TyeEgtOlQEuql-Nli2wMn~SekkzXS-SxVUzKd03Tz1cZby7RvmRc2rgxW5SLn98ts-tchmUfnZQi-wxXfYCkcRcy9ObYPM4uarueadpqVqBHmY3BQKWhjRpHFT-hVHzVow4b4q88Z28Hy3y28AX-vQ__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:16:50.307069",
+  "description": "Small military quadcopter drone, 60 cm wide, urban camouflage grey pattern, four rotors, glowing bright blue optical lens in the front, small integrated electric taser prongs underneath. Game-ready prop.",
+  "negative_prompt": "base, pedestal, ground",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 5000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DronChispas\\DronChispas_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DronChispas\\DronChispas.fbx"
+}

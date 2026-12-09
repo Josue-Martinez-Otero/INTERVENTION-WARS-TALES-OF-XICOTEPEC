@@ -1,0 +1,46 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_SkeletonSoldier
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: Soldado Esqueleto Ascendido
+  roleDescription: "Infanter\xEDa B\xE1sica / Patrulla"
+  faction: 1
+  role: 2
+  maxHealth: 180
+  maxShield: 0
+  moveSpeed: 4
+  attackRange: 15
+  damage: 14
+  damageType: 3
+  attacksPerSecond: 1
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 18
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 0
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 1.8
+  abilities:
+  - abilityName: Alerta de Refuerzos
+    description: "El cono de visi\xF3n dispara la alerta y llama refuerzos (EnemyPatrol)."
+    effect: 16
+    cooldown: 20
+    radius: 25
+    magnitude: 0
+    duration: 0
+    castRange: 0
+    delay: 0
+    autoCast: 0
+  items: []

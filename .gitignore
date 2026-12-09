@@ -112,3 +112,23 @@ InitTestScene*.unity*
 
 # Auto-generated cache in Assets folder
 /[Aa]ssets/[Ss]ceneDependencyCache*
+
+# Pipeline de terrenos (scripts Python en Tools/)
+__pycache__/
+*.pyc
+
+# Rasters intermedios del pipeline (regenerables desde los .raw fuente)
+/Tools/_lvl3/
+
+# Estado de la herramienta Aura (root) — los planes de Assets/.Aura/ sí se versionan
+/.Aura/
+
+# Configuración local del editor
+/.vscode/
+
+# Copia local del plugin de Aura (el manifest lo resuelve por git URL)
+/Packages/Aura/
+
+# Escenas autogeneradas por la recuperación de Unity tras un cierre anómalo
+/[Aa]ssets/_Recovery/
+/[Aa]ssets/_Recovery.meta

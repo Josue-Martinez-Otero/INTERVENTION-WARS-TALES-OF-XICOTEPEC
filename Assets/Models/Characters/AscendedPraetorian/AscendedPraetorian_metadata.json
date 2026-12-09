@@ -1,0 +1,24 @@
+{
+  "task_id": "6a186ed1-2b4c-4c8e-b081-f53052f03188",
+  "original_generation_task_id": "273d5108-cd6b-4b98-b94b-5a143527ed58",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/273d5108-cd6b-4b98-b94b-5a143527ed58/tripo_model_273d5108-cd6b-4b98-b94b-5a143527ed58.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC8yNzNkNTEwOC1jZDZiLTRiOTgtYjk0Yi01YTE0MzUyN2VkNTgvdHJpcG9fbW9kZWxfMjczZDUxMDgtY2Q2Yi00Yjk4LWI5NGItNWExNDM1MjdlZDU4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjE5N319fV19&Signature=SOVy3e2VIzpzvPBag1xd~5UbBoHIpGxTC29-6Vh6WMhInmvY6vzsr5Mtwbvw261dyFq1OJKki0zO6bnYz3jMg9vy9w2SMsUAti6o6KPRadu2HPUwUVB454mB2RSElZc4mzGonszm3mJ48z0pvw4zzfvlJmN9uWBGjo3fEtT9sT2tyM71f1iD-hhdsXeQuMSDtXVKvcAzVKNbv30SN0kkcJB6makvD-WozmHOklGSM8LDZGvJan11T-I-NWojqHRbtuCDvqsQIffnz2MBDitpl2qjxfFl49LDReyNnzY1DEm4FrPTYqyjHXuwMVkdo4EiuJ7EwH~wjIzOUpvIw7e3kQ__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model_rigged",
+  "generation_date": "2026-11-30T14:16:48.122676",
+  "description": "Elite alien praetorian commander boss, 2.30 m tall, dark metallic armor with ceremonial horns, conical helmet with single glowing monocular eye, photon claw gauntlet on left hand. Full body sci-fi game-ready boss, standing upright in T-pose, arms fully extended horizontally at shoulder height, palms facing down, legs straight, feet shoulder-width apart, T-pose",
+  "negative_prompt": "weapon in right hand, cannon, base, pedestal, palms facing forward, palms facing up",
+  "pose_type": "T-pose",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 10000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "rig_type": "biped",
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\AscendedPraetorian\\AscendedPraetorian_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\AscendedPraetorian\\AscendedPraetorian.glb"
+}

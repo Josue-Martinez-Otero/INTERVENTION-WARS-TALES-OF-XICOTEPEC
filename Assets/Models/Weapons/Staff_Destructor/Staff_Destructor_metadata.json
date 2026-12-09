@@ -1,0 +1,23 @@
+{
+  "task_id": "c2c9dd71-83d1-4672-8043-d721ed3310b8",
+  "original_generation_task_id": "17b5a497-a5da-4820-8d68-24eb224a8c88",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/17b5a497-a5da-4820-8d68-24eb224a8c88/tripo_model_17b5a497-a5da-4820-8d68-24eb224a8c88.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC8xN2I1YTQ5Ny1hNWRhLTQ4MjAtOGQ2OC0yNGViMjI0YThjODgvdHJpcG9fbW9kZWxfMTdiNWE0OTctYTVkYS00ODIwLThkNjgtMjRlYjIyNGE4Yzg4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjMwN319fV19&Signature=jNuiST1SCPuVAofp2149di-unRT5QgToluHLiGJS5COLSMXYkmwHqrcqGgj-ke2h4B8sEEDSUEHW69XosRYO5nmz~Ix5GlBw87q~JngCkq2eWenrBXARgScn~E7nAOoUeseGgW3rdORc9Ig5oqbMLtwMX9UOT1roNsAoOY4uB73FEYLtk99k4qO66tnRsHXyOZ0pWqcpBcnNI0zJthYy93b8CYuYaWfLUurjh41NRxY-yEhHXFlEMNxtytOaUJNe5MD0odhBu7RQqHv3BTwQ9Ixw7j3v22WzbZr9SvYNpf0tmF5WcCi6WDfcmdSRA~RvWvjYrbYZPot8TlY2Ex3GwA__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:18:42.596997",
+  "description": "Long alien energy staff weapon \"Destructor\", white and gold ornate metal shaft with glowing cyan energy crystal head, sci-fi, game-ready prop, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 3000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Staff_Destructor\\Staff_Destructor_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Staff_Destructor\\Staff_Destructor.fbx"
+}

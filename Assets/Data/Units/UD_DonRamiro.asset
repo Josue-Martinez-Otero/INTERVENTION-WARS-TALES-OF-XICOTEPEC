@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_DonRamiro
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: "Don Ramiro \"El Gu\xEDa\" Cano"
+  roleDescription: Explorador Baqueano Local
+  faction: 0
+  role: 1
+  maxHealth: 350
+  maxShield: 0
+  moveSpeed: 5
+  attackRange: 20
+  damage: 30
+  damageType: 0
+  attacksPerSecond: 0.55
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 30
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 2
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 1.68
+  abilities:
+  - abilityName: Conocimiento del Terreno
+    description: Revela atajos y enemigos ocultos en la niebla.
+    effect: 7
+    cooldown: 25
+    radius: 25
+    magnitude: 0
+    duration: 6
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: Paso Sigiloso
+    description: "Reduce la detecci\xF3n de los escuadrones cercanos."
+    effect: 6
+    cooldown: 30
+    radius: 12
+    magnitude: 0.5
+    duration: 10
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: "Se\xF1al de Suministros"
+    description: Marca alijos ocultos en el mapa (prototipo).
+    effect: 16
+    cooldown: 20
+    radius: 10
+    magnitude: 0
+    duration: 0
+    castRange: 10
+    delay: 0
+    autoCast: 0
+  items: []

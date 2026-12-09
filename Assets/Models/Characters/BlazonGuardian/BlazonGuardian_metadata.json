@@ -1,0 +1,24 @@
+{
+  "task_id": "fb5f39bb-a668-4650-9cb2-e15182641b3d",
+  "original_generation_task_id": "5ac3b1fd-c5e3-446e-8e01-ec98f4299c4d",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/5ac3b1fd-c5e3-446e-8e01-ec98f4299c4d/tripo_model_5ac3b1fd-c5e3-446e-8e01-ec98f4299c4d.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC81YWMzYjFmZC1jNWUzLTQ0NmUtOGUwMS1lYzk4ZjQyOTljNGQvdHJpcG9fbW9kZWxfNWFjM2IxZmQtYzVlMy00NDZlLThlMDEtZWM5OGY0Mjk5YzRkLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjE5M319fV19&Signature=is6cFZoZfCN8ePT57iLmW6MIc~2ESFlcFNeMBbcOuQ2V32S-kzFlh8Phj2viP6xjtLMKFuVHBBDQ3Yw2~2CPisT8SL7Rm4UiXQmYXt6kGB-dtH4SLpkSgdBKrKcFK80RStxnn2sQcVwY5lR2ofn3u8fUFBC5rJPiExi-32kQ6lrSPIkBl7ahUohiYAmkxgergdtanNyAAtX5uw6uNchBX8lAZ4pZJ-~K8~YaKUHICumQDh841MkN0nNYZ7VxWF0ftCEcKbbr9LmEL~6pmBpFdvYndAgHxSOz70G0hsZ7Q9eo3PhZo20C5m3Y6zEXf2PmykzPQSVKshCtXBrE59~jFg__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model_rigged",
+  "generation_date": "2026-11-30T14:16:47.917465",
+  "description": "Heavy alien guardian warrior, 2.10 m tall, bulky reinforced white armor with gold trim details, dorsal energy reactor on back glowing cyan, armored helmet. Full body sci-fi game-ready enemy, standing upright in T-pose, arms fully extended horizontally at shoulder height, palms facing down, legs straight, feet shoulder-width apart, T-pose",
+  "negative_prompt": "weapon in hands, staff, base, pedestal, palms facing forward, palms facing up",
+  "pose_type": "T-pose",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 10000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "rig_type": "biped",
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\BlazonGuardian\\BlazonGuardian_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\BlazonGuardian\\BlazonGuardian.glb"
+}
