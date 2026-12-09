@@ -1,0 +1,69 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &8494331926429288624
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 2229822145815546334}
+  - component: {fileID: 817100890472838012}
+  m_Layer: 0
+  m_Name: MapDebugPanel
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &2229822145815546334
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8494331926429288624}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &817100890472838012
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8494331926429288624}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5de06d6d1729e1438eccd9b2cd277c0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.DebugTools.MapDebugPanel
+  levelScenes:
+  - Level1_FogForest
+  - Level2_HydroDam
+  - Level3_CrestBastion
+  - Sandbox_TestMap
+  heroPrefabs:
+  - {fileID: 6305582734935054583, guid: 3cc4a5cb895a7994fb9e0f122aa256e3, type: 3}
+  - {fileID: 8293159746283834997, guid: 8c4738f619aaea04f88e5403afa57550, type: 3}
+  - {fileID: 8377920292008382577, guid: 5b2ba66a1a6b81044a0efcff672f814a, type: 3}
+  allyPrefabs:
+  - {fileID: 1590510432812267147, guid: 39ca5060da4a3da4aadb29fadc52b148, type: 3}
+  - {fileID: 6055954111864604186, guid: 0b79a4c8f7cf83647b3625db0766e663, type: 3}
+  - {fileID: 6727748457918081598, guid: 6972d641216ec5b4cb1ab4d432805089, type: 3}
+  enemyPrefabs:
+  - {fileID: 280187955412532454, guid: c922bb32467912d47a1059faccf5f10e, type: 3}
+  - {fileID: 8692201634067867687, guid: ccb8f4ec0e9596d4786151cd3027e732, type: 3}
+  - {fileID: 1848601735963788052, guid: c632363d93fe4c84e80575cd54336b7f, type: 3}
+  toggleKey: 94
+  visibleOnStart: 1
+  groundMask:
+    serializedVersion: 2
+    m_Bits: 4294967295
+  spawnRingRadius: 1.6

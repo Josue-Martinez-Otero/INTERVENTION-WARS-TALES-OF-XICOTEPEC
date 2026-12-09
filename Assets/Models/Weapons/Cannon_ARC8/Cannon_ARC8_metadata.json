@@ -1,0 +1,23 @@
+{
+  "task_id": "2ba0865a-88ed-4843-9906-3a706cb83d91",
+  "original_generation_task_id": "f5127a40-a323-4930-865e-d03dd3e0250f",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/f5127a40-a323-4930-865e-d03dd3e0250f/tripo_model_f5127a40-a323-4930-865e-d03dd3e0250f.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC9mNTEyN2E0MC1hMzIzLTQ5MzAtODY1ZS1kMDNkZDNlMDI1MGYvdHJpcG9fbW9kZWxfZjUxMjdhNDAtYTMyMy00OTMwLTg2NWUtZDAzZGQzZTAyNTBmLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjI1N319fV19&Signature=byMORxbj9OS-ZXQbMmoJiV8whFJk2Uqj2BYCs-mKuYquuN3nPezB3-2PpBDCRiXeVHln~aJiNAco5-3Q00kGnYsdWPVPZKu~XFTw9GqynmFJiqky3iH9Ezs5JVrBzaaSqJt97aSDwc09tYhe1XpkULASm-haaICBdXfd9cPJIc4j8JWe5cr8GWM07ibV1hoLfhtU-3qmfNDXSDZ3DXzAsJPZ5KRHEgpVxJA08kTCsHL7YQZbUjGRuLR3oVUf7HlxgHK6rITJSMhTa0KIuA6mgbNruKKxLLQMDRyfSW5cueN0my5I3maEtrWHY3c71iImU3aggLs~rcQUtGk83Y03ww__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:17:46.426145",
+  "description": "Heavy sci-fi thermal cannon \"ARC-8\" handheld weapon with glowing orange heat coils and attached plasma torch nozzle, industrial grey metal, game-ready prop, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 3000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Cannon_ARC8\\Cannon_ARC8_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Cannon_ARC8\\Cannon_ARC8.fbx"
+}

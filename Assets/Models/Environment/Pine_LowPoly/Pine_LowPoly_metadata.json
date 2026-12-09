@@ -1,0 +1,23 @@
+{
+  "task_id": "548573ae-bd98-4e5b-9aca-f715c08417b5",
+  "original_generation_task_id": "1583fafa-2523-4527-b99b-a68e63e35e17",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261207/1583fafa-2523-4527-b99b-a68e63e35e17/tripo_model_1583fafa-2523-4527-b99b-a68e63e35e17.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTIwNy8xNTgzZmFmYS0yNTIzLTQ1MjctYjk5Yi1hNjhlNjNlMzVlMTcvdHJpcG9fbW9kZWxfMTU4M2ZhZmEtMjUyMy00NTI3LWI5OWItYTY4ZTYzZTM1ZTE3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njc1NDU3N319fV19&Signature=i0ifZPX3fe9Ng2HaAPbsm7rRPQcrWAPGceaVdj~zC~g8g1YuqXkLinv8bIYsqs9-vESVwVODKLlHSN-NsPfy7iFk-27OUqs-pwEWVJ5ZFg5Ws5MQ3TRqT6Hj-XKrdsBa5B67ag0HeRRnDf6wkDoQctkqaas-y9F8yxLjpXRkmCQPelrXkCgzsQFQcz2aJjnozxFMlk1UWgRDzOlaLS8tYUd9rhvUOZ~pJgtMhgZEThG1GateuHAAlZj5RiCLrGmsoQ~edixcYA8VA2zmIXEZ8~bV3lZ8wqWtgP6PWoRwKPkj2OWq7Jmo5Pm3jbXlvVaOBE7enq4U~NsaYDge-YF1mw__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-12-07T12:29:51.372484",
+  "description": "Low-poly game-ready pine tree, tall straight reddish-brown trunk, dense conical crown of dark green layered needle branches, cloud forest conifer, single mesh, no ground plane, trunk base at the origin, vertical up axis, stylized for a real-time strategy game",
+  "negative_prompt": "ground plane, terrain, rocks, grass, roots, multiple trees, forest, photorealistic, high poly, text, people",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 1200,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Pine_LowPoly\\Pine_LowPoly_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Pine_LowPoly\\Pine_LowPoly.fbx"
+}

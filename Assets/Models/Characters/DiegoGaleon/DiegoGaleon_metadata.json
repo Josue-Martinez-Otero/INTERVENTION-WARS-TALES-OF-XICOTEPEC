@@ -1,0 +1,24 @@
+{
+  "task_id": "3eee1316-9b48-483f-aac2-f6675b088479",
+  "original_generation_task_id": "2b456d5d-d294-4c5f-9cc6-ab9ed3fc377b",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/2b456d5d-d294-4c5f-9cc6-ab9ed3fc377b/tripo_model_2b456d5d-d294-4c5f-9cc6-ab9ed3fc377b.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC8yYjQ1NmQ1ZC1kMjk0LTRjNWYtOWNjNi1hYjllZDNmYzM3N2IvdHJpcG9fbW9kZWxfMmI0NTZkNWQtZDI5NC00YzVmLTljYzYtYWI5ZWQzZmMzNzdiLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjA0MH19fV19&Signature=F541CFt-BXhida-n-P7~TgZQPGtoZzYI~NtoES4xO75X0QMFmDEuKzFavJZsBwi3Y8AGx26XBXJzWjxsG4K222l8rwwDIF8KIJUvxwbng6USdk7fJkAHrpgM0htqNk6Kh8OIFnX1xQR5FNAL64SfKs4Irn3f~TzFJAtP15NCM9PXMG9im3lqQTuk8CDCw~AnKkhoMxhz0NfmebkAokxqhVGitLyiunrWHmuWGa9hxp095X5MTDY~LTakYT81IXdJQFTp9R18M-RRjSqlCGgTlYcfPmYdZhlfDsTfYCa9ZX9ipIGA5-OM6mHKhs1ZwOWSsCNNTccQgUJpu93~sIWXEA__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model_rigged",
+  "generation_date": "2026-11-30T14:15:12.861783",
+  "description": "Male combat pilot, 1.78 m, realistic sci-fi soldier. Light high-pressure flight suit in navy blue, tactical harness, holographic mapping device on forearm, short hair, no helmet. Full body, game-ready character, standing upright in T-pose, arms fully extended horizontally at shoulder height, palms facing down, legs straight, feet shoulder-width apart, T-pose",
+  "negative_prompt": "weapon in hands, base, pedestal, palms facing forward, palms facing up",
+  "pose_type": "T-pose",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 10000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "rig_type": "biped",
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DiegoGaleon\\DiegoGaleon_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\DiegoGaleon\\DiegoGaleon.glb"
+}

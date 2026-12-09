@@ -1,0 +1,23 @@
+{
+  "task_id": "0ccdced8-fc4e-4c65-9dfa-cfa1f145f15c",
+  "original_generation_task_id": "7fb74193-1cec-4597-b01b-ccf22dfc0e1e",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/7fb74193-1cec-4597-b01b-ccf22dfc0e1e/tripo_model_7fb74193-1cec-4597-b01b-ccf22dfc0e1e.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC83ZmI3NDE5My0xY2VjLTQ1OTctYjAxYi1jY2YyMmRmYzBlMWUvdHJpcG9fbW9kZWxfN2ZiNzQxOTMtMWNlYy00NTk3LWIwMWItY2NmMjJkZmMwZTFlLmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjI1OH19fV19&Signature=aQbiszTIea6YzFDTTvLrhKH9~7qle3PvXXwf3hjG9epTcQ9ZavJb2GDAIe7jQZzd8mvuBTRhN6f5HpEnlO-VP7CqBUdRqYmR5oXLTWXdt-ASMebyAwQ6xm3j05wthpwMVFOh5GQsZYRAcZ3DVsGunMPMvjqTefKJ2QmOGJGxY-8rO1wvjXcRcntSEHIT-~pcocDR1OrFhvT6BR9Z4KGPPUYAAQi1qUsCgAD2TUupCqkcGyiIeacEfQ5Wayys2ungzLCgoCH~b7LejueW3nZonVWhM02vHqcmGmNmUCk7IZIPffXf08k62QaibR~b9Jn9MKTQ3eOVe2fI4xOhrRv1wg__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:17:45.233161",
+  "description": "Compact silenced submachine gun \"Sombra\" with long suppressor and laser designator on top rail, matte black, sci-fi military, game-ready prop, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 3000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\SMG_Sombra\\SMG_Sombra_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\SMG_Sombra\\SMG_Sombra.fbx"
+}

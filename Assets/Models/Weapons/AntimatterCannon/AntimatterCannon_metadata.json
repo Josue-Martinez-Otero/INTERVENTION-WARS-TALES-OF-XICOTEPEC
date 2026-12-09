@@ -1,0 +1,23 @@
+{
+  "task_id": "027827fe-3359-46c9-b6ee-4dbae3783c13",
+  "original_generation_task_id": "70909ede-4bae-417d-a1f3-0019fe0ece57",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261130/70909ede-4bae-417d-a1f3-0019fe0ece57/tripo_model_70909ede-4bae-417d-a1f3-0019fe0ece57.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTEzMC83MDkwOWVkZS00YmFlLTQxN2QtYTFmMy0wMDE5ZmUwZWNlNTcvdHJpcG9fbW9kZWxfNzA5MDllZGUtNGJhZS00MTdkLWExZjMtMDAxOWZlMGVjZTU3LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NjE1NjMxN319fV19&Signature=S1UMLXqDYX~-e3ZUEJ-rAdbd~opO47Y~hD3V6y8XaUExWb22vMs9JOd8i7wQbjzxgRQQyOSwFvBSorT8fqiOoPHPRBLrwanZlurkKPLFECn6XaTu~TkiS7ORY8L0TChVUuj21CshkvI6EaP0BivAkKbXgzAynxjz4BFI9owP0Yr-3FtIQ4NLvlCGX0kRE8ZcelcoO2~Ff~KGZ7~v1QOYkY5gUWk6rCarmDx~o-J1lqjRN--WG0jb0OkxyU5lojRCwyGeO29~DgB~ebX2Z04DJPpcEEbkNhBEm6pjRAhKQSfriVkGHKQ~HKZhl4XbgS9r5oPUVovU0JKH2~t8A-qweQ__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-11-30T14:18:45.462316",
+  "description": "Heavy alien antimatter arm cannon, dark metallic armor plating with glowing violet antimatter core and large barrel, sci-fi boss weapon, game-ready prop, isolated.",
+  "negative_prompt": "hands, person, base, stand",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 3000,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\AntimatterCannon\\AntimatterCannon_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\AntimatterCannon\\AntimatterCannon.fbx"
+}

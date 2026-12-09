@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_DronChispas
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: Dron "Chispas"
+  roleDescription: "Reconocimiento y Hackeo A\xE9reo"
+  faction: 0
+  role: 1
+  maxHealth: 220
+  maxShield: 0
+  moveSpeed: 6.5
+  attackRange: 10
+  damage: 8
+  damageType: 2
+  attacksPerSecond: 1.5
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 35
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 1
+  canFly: 1
+  flyHeight: 3.5
+  heightMeters: 0.6
+  abilities:
+  - abilityName: "Escaneo T\xE9rmico"
+    description: Revela unidades invisibles y minas en la niebla.
+    effect: 7
+    cooldown: 20
+    radius: 22
+    magnitude: 0
+    duration: 8
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: Pulso de Hackeo
+    description: Desactiva torretas y acelera la captura de inhibidores.
+    effect: 8
+    cooldown: 30
+    radius: 8
+    magnitude: 0
+    duration: 4
+    castRange: 14
+    delay: 0
+    autoCast: 1
+  - abilityName: "Se\xF1al de Distracci\xF3n"
+    description: Atrae patrullas enemigas hacia el dron.
+    effect: 15
+    cooldown: 35
+    radius: 20
+    magnitude: 0
+    duration: 5
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  items: []

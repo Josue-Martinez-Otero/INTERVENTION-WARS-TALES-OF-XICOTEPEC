@@ -1,0 +1,23 @@
+{
+  "task_id": "67fcd669-5d51-40a0-bd40-624b76ef0ee5",
+  "original_generation_task_id": "849f94ec-524c-4fae-95d6-ed97f1d729a8",
+  "original_model_url": "https://openapi-dl.data.tripo3d.com/tcli_af214df3136f4037b860bb82d8a79830/20261207/849f94ec-524c-4fae-95d6-ed97f1d729a8/tripo_model_849f94ec-524c-4fae-95d6-ed97f1d729a8.glb?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9vcGVuYXBpLWRsLmRhdGEudHJpcG8zZC5jb20vdGNsaV9hZjIxNGRmMzEzNmY0MDM3Yjg2MGJiODJkOGE3OTgzMC8yMDI2MTIwNy84NDlmOTRlYy01MjRjLTRmYWUtOTVkNi1lZDk3ZjFkNzI5YTgvdHJpcG9fbW9kZWxfODQ5Zjk0ZWMtNTI0Yy00ZmFlLTk1ZDYtZWQ5N2YxZDcyOWE4LmdsYiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5Njc1NDU4MH19fV19&Signature=iEm29p46~S7GeEvS6R3IKC7BN0j0lXLZKZkZpADGbGA45CrJBO-BVTG1s5Ki3oZllYRrkpGkQLmM5jqky0-t8PtyAe3nfHut3rQs2JWuRz6ZqPE8p1ANZhqJdg0WUlRtp2awZWEfNI5wNYmsLjzG5I50CqJog6OqV7OEgyo0JyA9NlSJ62Q5p90jyrIstSpCmCbTgJ-WRGdsDGgnqafM54w6bYUplff36FGeUe9vBGgKw78MtAcZY0qxH3NbE0ShXoTjdInZn4RrTdigu8VdKFf2U7iAXthz5KwaD3f~6-hQjjS~bRGpKB0U2t3e66eDzg9e0LG3ExeqL7Nh2kwdJA__&Key-Pair-Id=K1676C64NMVM2J",
+  "generation_type": "text_to_model",
+  "generation_date": "2026-12-07T12:29:53.840804",
+  "description": "Low-poly game-ready oyamel sacred fir tree, straight grey-brown trunk, narrow tall conical crown with layered deep blue-green needle tiers, high altitude Mexican fir, single mesh, no ground plane, trunk base at the origin, vertical up axis, stylized for a real-time strategy game",
+  "negative_prompt": "ground plane, terrain, rocks, grass, roots, multiple trees, forest, photorealistic, high poly, text, people",
+  "pose_type": "Default",
+  "model_version": "P1-20260311",
+  "pbr": false,
+  "face_limit": 1200,
+  "quad": false,
+  "convert_to_fbx": true,
+  "texture_files": [
+    {
+      "role": "BaseColor",
+      "path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Oyamel_LowPoly\\Oyamel_LowPoly_BaseColor.jpg",
+      "mime_type": "image/jpeg"
+    }
+  ],
+  "file_path": "C:\\Users\\jops_\\OneDrive\\Documentos\\GitHub\\INTERVENTION-WARS-TALES-OF-XICOTEPEC\\Assets\\Generated_Models\\Oyamel_LowPoly\\Oyamel_LowPoly.fbx"
+}

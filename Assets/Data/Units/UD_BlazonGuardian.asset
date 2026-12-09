@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_BlazonGuardian
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: "Guardi\xE1n Blasonado Ascendido"
+  roleDescription: Unidad Pesada / Antiblindaje
+  faction: 1
+  role: 2
+  maxHealth: 950
+  maxShield: 0
+  moveSpeed: 3.2
+  attackRange: 14
+  damage: 55
+  damageType: 4
+  attacksPerSecond: 0.7
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 20
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 0
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 2.1
+  abilities:
+  - abilityName: "Impacto S\xEDsmico"
+    description: "Golpea el suelo aturdiendo infanter\xEDa y veh\xEDculos."
+    effect: 8
+    cooldown: 25
+    radius: 8
+    magnitude: 40
+    duration: 3
+    castRange: 10
+    delay: 0
+    autoCast: 1
+  - abilityName: Carga de Ruptura
+    description: Embestida frontal contra Muros Aegis.
+    effect: 12
+    cooldown: 30
+    radius: 5
+    magnitude: 60
+    duration: 2.5
+    castRange: 18
+    delay: 0
+    autoCast: 1
+  - abilityName: Condensador de Plasma
+    description: "Auto-reparaci\xF3n parcial."
+    effect: 13
+    cooldown: 40
+    radius: 3
+    magnitude: 150
+    duration: 0
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  items: []

@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_DiegoGaleon
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: "Diego \"Gale\xF3n\" Cruz"
+  roleDescription: "Piloto / Reconocimiento y Ataque A\xE9reo"
+  faction: 0
+  role: 0
+  maxHealth: 520
+  maxShield: 0
+  moveSpeed: 5.5
+  attackRange: 16
+  damage: 22
+  damageType: 2
+  attacksPerSecond: 2.2
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 26
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 0
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 1.78
+  abilities:
+  - abilityName: Niebla de Radar
+    description: Ciega sensores enemigos en un sector.
+    effect: 9
+    cooldown: 35
+    radius: 18
+    magnitude: 0.6
+    duration: 8
+    castRange: 30
+    delay: 0
+    autoCast: 1
+  - abilityName: Pasada de Caza VTOL
+    description: "Ataque a\xE9reo lineal con misiles."
+    effect: 0
+    cooldown: 60
+    radius: 10
+    magnitude: 140
+    duration: 0.5
+    castRange: 40
+    delay: 2.5
+    autoCast: 1
+  - abilityName: "Dron de Revelaci\xF3n"
+    description: Revela unidades ocultas en el sector.
+    effect: 7
+    cooldown: 30
+    radius: 20
+    magnitude: 0
+    duration: 8
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: "Acelerar Extracci\xF3n"
+    description: Aumenta velocidad de transporte de aliados cercanos.
+    effect: 4
+    cooldown: 40
+    radius: 12
+    magnitude: 0.4
+    duration: 10
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  items:
+  - "Dron de Mapeo T\xE1ctico"
+  - "C\xE1psula de Evacuaci\xF3n"

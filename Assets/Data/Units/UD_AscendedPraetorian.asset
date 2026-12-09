@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_AscendedPraetorian
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: Pretoriano Ascendido
+  roleDescription: Comandante Elite / Jefe Final
+  faction: 1
+  role: 2
+  maxHealth: 2400
+  maxShield: 800
+  moveSpeed: 4.3
+  attackRange: 16
+  damage: 75
+  damageType: 5
+  attacksPerSecond: 0.9
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 26
+  healPerSecond: 0
+  healRadius: 0
+  stealth: 0
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 2.3
+  abilities:
+  - abilityName: Aura de Dominio
+    description: "Potencia da\xF1o y velocidad de las tropas cercanas."
+    effect: 3
+    cooldown: 30
+    radius: 14
+    magnitude: 0.25
+    duration: 10
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: Salto Gravitatorio
+    description: Salta sobre la retaguardia aturdiendo al caer.
+    effect: 12
+    cooldown: 35
+    radius: 7
+    magnitude: 150
+    duration: 3
+    castRange: 25
+    delay: 0
+    autoCast: 1
+  - abilityName: Escudo de Gravitones
+    description: Invulnerabilidad frontal temporal.
+    effect: 14
+    cooldown: 50
+    radius: 3
+    magnitude: 0
+    duration: 6
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  items: []

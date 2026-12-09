@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d9c83be4691c58d4185d9d85ae814a16, type: 3}
+  m_Name: UD_DraSofia
+  m_EditorClassIdentifier: Assembly-CSharp::InterventionWars.Units.UnitDefinition
+  unitName: "Dra. Sof\xEDa \"Especialista\" Hinojosa"
+  roleDescription: "M\xE9dica Militar y Cient\xEDfica"
+  faction: 0
+  role: 1
+  maxHealth: 380
+  maxShield: 0
+  moveSpeed: 4.5
+  attackRange: 12
+  damage: 12
+  damageType: 0
+  attacksPerSecond: 1
+  critChance: 0.1
+  critMultiplier: 1.5
+  visionRange: 18
+  healPerSecond: 25
+  healRadius: 6
+  stealth: 0
+  canFly: 0
+  flyHeight: 0
+  heightMeters: 1.65
+  abilities:
+  - abilityName: "Campo de Curaci\xF3n Quir\xFArgico"
+    description: "Nanomedicina que regenera infanter\xEDa cercana."
+    effect: 1
+    cooldown: 20
+    radius: 10
+    magnitude: 25
+    duration: 6
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: "Inyecci\xF3n de Adrenalina"
+    description: Buff temporal de velocidad.
+    effect: 4
+    cooldown: 25
+    radius: 8
+    magnitude: 0.35
+    duration: 6
+    castRange: 20
+    delay: 0
+    autoCast: 1
+  - abilityName: "An\xE1lisis de Vulnerabilidad"
+    description: Reduce la armadura de un enemigo.
+    effect: 10
+    cooldown: 20
+    radius: 4
+    magnitude: 0.35
+    duration: 8
+    castRange: 12
+    delay: 0
+    autoCast: 1
+  items: []
